@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 1rem;
+    /* GlowNature Palette — OKLCH raw L C H */
+    --background: 1 0 0;
+    --foreground: 0.21 0.02 255;
+    --card: 1 0 0;
+    --card-foreground: 0.21 0.02 255;
+    --popover: 1 0 0;
+    --popover-foreground: 0.21 0.02 255;
+    /* Forest green primary */
+    --primary: 0.45 0.1 153;
+    --primary-foreground: 1 0 0;
+    /* Sage green secondary */
+    --secondary: 0.84 0.05 150;
+    --secondary-foreground: 0.21 0.02 255;
+    /* Beige muted */
+    --muted: 0.95 0.02 70;
+    --muted-foreground: 0.52 0.02 255;
+    /* Blush pink accent */
+    --accent: 0.92 0.04 10;
+    --accent-foreground: 0.21 0.02 255;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    --border: 0.92 0.005 255;
+    --input: 0.92 0.005 255;
+    --ring: 0.45 0.1 153;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.21 0.02 255;
+    --sidebar-primary: 0.45 0.1 153;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.95 0.02 70;
+    --sidebar-accent-foreground: 0.21 0.02 255;
+    --sidebar-border: 0.92 0.005 255;
+    --sidebar-ring: 0.45 0.1 153;
+
+    /* Custom brand tokens */
+    --beige: 0.95 0.02 70;
+    --beige-deep: 0.93 0.025 70;
+    --blush: 0.92 0.04 10;
+    --sage: 0.84 0.05 150;
+    --sage-deep: 0.8 0.07 150;
+    --forest: 0.45 0.1 153;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Playfair Display", serif;
+  }
+  .font-body {
+    font-family: "Inter", sans-serif;
+  }
+
+  /* Fade-in animation for scroll reveals */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 {
+    transition-delay: 0.1s;
+  }
+  .reveal-delay-2 {
+    transition-delay: 0.2s;
+  }
+  .reveal-delay-3 {
+    transition-delay: 0.3s;
+  }
+  .reveal-delay-4 {
+    transition-delay: 0.4s;
+  }
+
+  /* Organic blob shape */
+  .blob-shape {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+}
